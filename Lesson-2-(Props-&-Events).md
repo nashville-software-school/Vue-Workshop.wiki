@@ -772,7 +772,7 @@ If you inspect your local storage values in your devtools (by checking the Appli
 
 > App.vue
 
-```vue
+```js
 const contacts = ref(JSON.parse(localStorage.getItem('contacts')))
 ```
 
