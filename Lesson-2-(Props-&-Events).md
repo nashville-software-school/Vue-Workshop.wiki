@@ -721,7 +721,7 @@ To clear the form, simply reset all the properties on the form object inside the
 
 > ContactForm.vue
 
-```vue
+```js
 const handleSubmit = () => {
   emit('submit', form.value)
   form.value = {
