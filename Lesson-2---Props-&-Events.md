@@ -703,7 +703,7 @@ You might also want to use `v-if` to conditionally show some help text underneat
 
 Now add the same logic to the phone number field.
 
-## Final touches
+## Final touches (Optional)
 
 > At this point we've covered all the learning objectives for this lesson and you're welcome to explore the project vault for more exercises. This section is optional
 
