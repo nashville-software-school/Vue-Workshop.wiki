@@ -1,4 +1,4 @@
-![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/master/images/vue-green-background.png?raw=true)
+![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/main/images/vue-green-background.png?raw=true)
 
 
 [![](https://img.shields.io/badge/router-route_definitions-orange?logo=vue.js)](https://router.vuejs.org/guide/#javascript)
