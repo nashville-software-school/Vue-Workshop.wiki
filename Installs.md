@@ -1,3 +1,7 @@
+![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/master/images/vue-green-background.png?raw=true)
+
+# Installs
+
 ## Vue Devtools
 
 Vue Devtools is a browser extension for inspecting and debugging Vue applications alongside your browser's normal devtools
