@@ -50,9 +50,9 @@ Please follow the installation steps outlined [[here|Installs]]
 
 ## Table of Contents
 
-1. Chapter 1: Component Basics
-1. Chapter 2: Props & Events
-1. Chapter 3: State Management Patterns
-1. Chapter 4: Vue Router (Basics)
-1. Chapter 5: Vue Router (Navigation Guards & Query Params)
-1. Chapter 6: Unit Testing with Vitest
+1. Component Basics
+1. Props & Events
+1. State Management Patterns
+1. Vue Router (Basics)
+1. Vue Router (Navigation Guards & Query Params)
+1. Unit Testing with Vitest
