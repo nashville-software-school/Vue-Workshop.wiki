@@ -4,6 +4,8 @@
 
 Welcome to the Vue.js workshop! In this course we're going to explore all the building blocks of Vue.js--a progressive front end framework with the ability to scale between a lightweight library and full featured framework depending on your application's needs.
 
+[![Vue Documentary](https://img.youtube.com/vi/OrxmtDw4pVI/0.jpg)](https://www.youtube.com/watch?v=[YOUTUBE_VIDEO_ID_HERE](https://www.youtube.com/watch?v=OrxmtDw4pVI))
+
 ## Who is this course for?
 
 This course is designed for novice JavaScript developers. Specifically it's been designed for recent **Nashville Software School** grads that are interested in learning more about front end development. Vue is an alternative to React, with which I assume you are likely familiar. Although React experience it's not a prerequisite, this course will occasionally make comparisons to basic React features along the way. If you liked React during your time at NSS, I think you'll 💚💚💚 Vue.
