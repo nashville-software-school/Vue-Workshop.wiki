@@ -223,7 +223,7 @@ Let's create a new file that will act as our recipe store and we'll define our s
 ```js
 import { ref } from 'vue'
 
-const apiKey = '579e462937de40cfab3e21b90a4106f4'
+const apiKey = 'your_api_key_here'
 const spoonacularBaseUrl = `https://api.spoonacular.com/recipes/random?apiKey=${apiKey}`
 
 export const keywords = ref([])
