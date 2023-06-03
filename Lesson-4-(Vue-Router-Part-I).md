@@ -1,5 +1,9 @@
 ![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/main/images/vue-green-background.png?raw=true)
 
+> **NOTE**: This chapter has prerequisites
+>
+> - [What is Firestore](https://www.youtube.com/watch?v=v_hR4K4auoQ)
+> - [Getting started with Firestore](https://us02web.zoom.us/rec/play/XP0ieGjaMcy7W7r1go2uNTQYBqnAFp_o4d3MehvdVkpo3hFG7A30eHTpwm4sdGLuWba0AP6BaQrEE6mQ.qcWmOjYQliQN0Zas)
 
 [![](https://img.shields.io/badge/router-route_definitions-orange?logo=vue.js)](https://router.vuejs.org/guide/#javascript)
 [![](https://img.shields.io/badge/router-dynamic_routes-orange?logo=vue.js)](https://router.vuejs.org/guide/essentials/dynamic-matching.html)
