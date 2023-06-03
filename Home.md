@@ -1,4 +1,4 @@
-![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/master/images/vue-green-background.png?raw=true)
+![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/main/images/vue-green-background.png?raw=true)
 
 # 👋 Hello Vue
 
