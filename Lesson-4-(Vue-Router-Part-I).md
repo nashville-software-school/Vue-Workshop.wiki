@@ -13,7 +13,7 @@
 
 So far in this course we've only created applications with a single view. Over the next two lessons we're going to build a multipage blogging app called _Scribble_. We'll leverage the vue-router package to handle routing and navigation. We'll also be using Firebase for data persistence, authentication, and file upload storage.
 
-View a demo of the app [here](https://nss-vue-scribble.web.app/)
+View the demo application [here](https://nss-vue-scribble.web.app/) and the finished code [here](https://github.com/nashville-software-school/Vue-Workshop/tree/main/projects/scribble)
 
 > **Learning Objectives**: By the end of this chapter you should know how to
 >
