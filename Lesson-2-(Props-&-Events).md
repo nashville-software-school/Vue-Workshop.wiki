@@ -15,6 +15,8 @@
 
 In this lesson we're going to use multiple components to make a simple Phonebook application.
 
+View the demo application [here](https://nss-vue-phonebook.web.app/) and the finished code [here](https://github.com/nashville-software-school/Vue-Workshop/tree/main/projects/phonebook)
+
 > **Learning Objectives**: By the end of this chapter you should know how to
 >
 > - Create a new Vue application
