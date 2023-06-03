@@ -1,5 +1,10 @@
 ![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/main/images/vue-green-background.png?raw=true)
 
+> **NOTE**: This chapter has prerequisites. Make sure you're comfortable with the `async` and `await` keywords
+>
+> - [Simplify promises with async/await (1/2)](https://www.youtube.com/watch?v=Yp9KIcSKTNo)
+> - [Simplify promises with async/await (2/2)](https://www.youtube.com/watch?v=tc8DU14qX6I)
+
 [![](https://img.shields.io/badge/component-state_management-green?logo=vue.js)](https://vuejs.org/guide/scaling-up/state-management.html)
 
 # State management
