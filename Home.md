@@ -47,12 +47,3 @@ Every project you build will be deployed to Firebase so you can show off all you
 ## Installations
 
 Please follow the installation steps outlined [[here|Installs]]
-
-## Table of Contents
-
-1. Component Basics
-1. Props & Events
-1. State Management Patterns
-1. Vue Router (Basics)
-1. Vue Router (Navigation Guards & Query Params)
-1. Unit Testing with Vitest
