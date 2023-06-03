@@ -10,6 +10,8 @@
 
 In this lesson we're going to build an app that lets users search for recipes by ingredients and save their favorites. While we make it we'll explore alternative ways of managing state in our application. 
 
+View the demo application [here](https://nss-vue-recipe-finder.web.app/) and the finished code [here](https://github.com/nashville-software-school/Vue-Workshop/tree/main/projects/recipe-finder)
+
 > **Learning Objectives**: By the end of this chapter you should know how to
 >
 > - Define what a store is
