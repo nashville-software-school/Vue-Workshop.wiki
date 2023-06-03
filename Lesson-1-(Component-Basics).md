@@ -1,4 +1,4 @@
-![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/master/images/vue-green-background.png?raw=true)
+![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/main/images/vue-green-background.png?raw=true)
 
 [![](https://img.shields.io/badge/component-ref-green?logo=vue.js)](https://vuejs.org/guide/essentials/reactivity-fundamentals.html#reactive-variables-with-ref)
 [![](https://img.shields.io/badge/component-text_interpolation-green?logo=vue.js)](https://vuejs.org/guide/essentials/template-syntax.html#text-interpolation)
