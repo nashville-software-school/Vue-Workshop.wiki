@@ -1,4 +1,4 @@
-![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/master/images/vue-green-background.png?raw=true)
+![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/main/images/vue-green-background.png?raw=true)
 
 [![](https://img.shields.io/badge/component-v--for-green?logo=vue.js)](https://vuejs.org/guide/essentials/list.html)
 [![](https://img.shields.io/badge/component-v--model-green?logo=vue.js)](https://vuejs.org/guide/components/v-model.html)
