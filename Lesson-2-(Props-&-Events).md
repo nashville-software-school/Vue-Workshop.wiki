@@ -1,5 +1,9 @@
 ![Vue Logo](https://github.com/nashville-software-school/Vue-Workshop/blob/main/images/vue-green-background.png?raw=true)
 
+> **NOTE**: There is a Javascript prerequisites for this chapter
+>
+> - [Destructuring and spread operator](https://www.youtube.com/watch?v=NIq3qLaHCIs)
+
 [![](https://img.shields.io/badge/component-v--for-green?logo=vue.js)](https://vuejs.org/guide/essentials/list.html)
 [![](https://img.shields.io/badge/component-v--model-green?logo=vue.js)](https://vuejs.org/guide/components/v-model.html)
 [![](https://img.shields.io/badge/component-props-green?logo=vue.js)](https://vuejs.org/guide/components/props.html#props)
