@@ -19,7 +19,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - Simple refs
 > - Simple methods
 > - Passing props to child components
-> - $emit events to parent components
+> - Emitting events to parent components
 > - CSS class binding
 > - Computed variables
 
@@ -31,7 +31,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - Conditional rendering with `v-if`
 > - Simple refs
 > - Passing props to child components
-> - $emit events to parent components
+> - Emitting events to parent components
 > - Computed variables
 
 🔥🔥 [**Flashcard Trivia**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/star-wars-trivia.md)
@@ -41,7 +41,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - Iterating with `v-for`
 > - Conditional rendering with `v-if`
 > - Passing props to child components
-> - $emit events to parent components
+> - Emitting events to parent components
 > - Computed variables
 
 🔥🔥🔥 [**Matching/Guessing Game**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/matching-game.md)
@@ -51,7 +51,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - Iterating with `v-for`
 > - CSS class binding
 > - Passing props to child components
-> - $emit events to parent components
+> - Emitting events to parent components
 > - Computed variables
 
 #### Level 3
