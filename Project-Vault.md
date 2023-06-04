@@ -12,7 +12,7 @@
 
 _The following projects can be done as soon as you've completed Lesson 2_
 
-🔥 [**Scoreboard**](./scoreboard.md)
+🔥 [**Scoreboard**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/scoreboard.md)
 
 > Great exercise in:
 >
@@ -34,7 +34,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - $emit events to parent components
 > - Computed variables
 
-🔥🔥 [**Flashcard Trivia**](./star-wars-trivia.md)
+🔥🔥 [**Flashcard Trivia**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/star-wars-trivia.md)
 
 > Great exercise in:
 >
@@ -44,7 +44,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - $emit events to parent components
 > - Computed variables
 
-🔥🔥🔥 [**Matching/Guessing Game**](./matching-game.md)
+🔥🔥🔥 [**Matching/Guessing Game**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/matching-game.md)
 
 > Great exercise in:
 >
