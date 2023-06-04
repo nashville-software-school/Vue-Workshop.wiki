@@ -16,12 +16,12 @@ _The following projects can be done as soon as you've completed Lesson 2_
 
 > Great exercise in:
 >
-> - Component data
+> - Simple refs
 > - Simple methods
 > - Passing props to child components
 > - $emit events to parent components
 > - CSS class binding
-> - Computed properties
+> - Computed variables
 
 🔥 [**Spelling Test**](./spelling-test.md)
 
@@ -29,35 +29,30 @@ _The following projects can be done as soon as you've completed Lesson 2_
 >
 > - Simple model binding with `v-model`
 > - Conditional rendering with `v-if`
-> - Component data
-> - Component methods
+> - Simple refs
 > - Passing props to child components
 > - $emit events to parent components
-> - Computed properties
+> - Computed variables
 
 🔥🔥 [**Flashcard Trivia**](./star-wars-trivia.md)
 
 > Great exercise in:
 >
 > - Iterating with `v-for`
-> - Component data
 > - Conditional rendering with `v-if`
-> - Simple methods
 > - Passing props to child components
 > - $emit events to parent components
-> - Computed properties
+> - Computed variables
 
 🔥🔥🔥 [**Matching/Guessing Game**](./matching-game.md)
 
 > Great exercise in:
 >
 > - Iterating with `v-for`
-> - Component data
-> - Component methods
 > - CSS class binding
 > - Passing props to child components
 > - $emit events to parent components
-> - Computed properties
+> - Computed variables
 
 #### Level 3
 
