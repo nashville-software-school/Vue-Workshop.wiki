@@ -54,7 +54,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - Emitting events to parent components
 > - Computed variables
 
-#### Level 3
+#### Level 2
 
 _The following projects can be done as soon as you've completed Lesson 3_
 
@@ -68,7 +68,7 @@ _The following projects can be done as soon as you've completed Lesson 3_
 > - Model binding with `v-model`
 > - Computed variables
 
-#### Level 4
+#### Level 3
 
 _The following projects can be done as soon as you've completed Lesson 4_
 
