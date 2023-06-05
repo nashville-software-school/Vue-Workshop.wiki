@@ -23,7 +23,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - CSS class binding
 > - Computed variables
 
-🔥 [**Spelling Test**](./spelling-test.md)
+🔥 [**Spelling Test**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/spelling-test.md)
 
 > Great exercise in:
 >
