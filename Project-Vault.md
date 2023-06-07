@@ -58,6 +58,12 @@ _The following projects can be done as soon as you've completed Lesson 2_
 
 _The following projects can be done as soon as you've completed Lesson 3_
 
+🔥 [Avatar Builder](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/avatar-builder.md)
+>
+> - State management
+> - Model binding with `v-model`
+> - Computed variables
+
 🔥🔥 [**Event Dashboard**](./event-dashboard.md)
 
 > Great exercise in:
