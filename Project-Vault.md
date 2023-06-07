@@ -64,7 +64,7 @@ _The following projects can be done as soon as you've completed Lesson 3_
 > - Model binding with `v-model`
 > - Computed variables
 
-🔥🔥 [**Event Dashboard**](./event-dashboard.md)
+🔥🔥 [**Event Dashboard**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/event-dashboard.md)
 
 > Great exercise in:
 >
