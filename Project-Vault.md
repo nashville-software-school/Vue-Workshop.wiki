@@ -78,7 +78,7 @@ _The following projects can be done as soon as you've completed Lesson 3_
 
 _The following projects can be done as soon as you've completed Lesson 4_
 
-🔥🔥 [**Madlibs**](./madlibs.md)
+🔥🔥 [**Madlibs**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/madlibs.md)
 
 > Great exercise in:
 >
@@ -92,12 +92,12 @@ _The following projects can be done as soon as you've completed Lesson 4_
 > - Computed variables
 > - State management
 
-🔥🔥🔥 [**GeoNash**](./geocache-nash.md)
+🔥🔥🔥 [**GeoNash**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/geocache-nash.md)
 
 > Great exercise in:
 >
 > - Vue router
-> - Using maps
+> - Street maps using Leaflet
 > - Firebase authentication
 > - Navigation guards
 > - Cloud Firestore
