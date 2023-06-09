@@ -26,7 +26,6 @@ Vue at its core is also just a library for reactive rendering, however there is 
 - Leverage the composition API in Vue 3
 - Learn how and why components can communicate with each other
 - Learn different techniques of managing state in a Vue application
-- Learn techniques for reusability in the Vue ecosystem
 - Learn to leverage the Vue router to create Single Page Applications
 - Build out a portfolio of projects by deploying all applications that you build
 
