@@ -10,6 +10,32 @@
 
 #### Level 1
 
+_The following exercises can be done as soon as you've completed Lesson 1_
+
+🔥 [**Framework Picker**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/framework-picker.md)
+
+> Great exercise in:
+>
+> - ref variables
+> - Text interpolation
+> - Binding to attributes
+> - Binding to click events
+> - Conditional rendering with `v-if`
+
+🔥🔥 [**Current Weather**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/weather-component.md)
+
+> Great exercise in:
+>
+> - ref variables
+> - Text interpolation
+> - Binding to attributes
+> - Binding to click events
+> - Conditional rendering with `v-if`
+> - Using a 3rd party API
+
+
+#### Level 2
+
 _The following projects can be done as soon as you've completed Lesson 2_
 
 🔥 [**Scoreboard**](https://github.com/nashville-software-school/Vue-Workshop/blob/main/project-vault/scoreboard.md)
@@ -17,7 +43,6 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > Great exercise in:
 >
 > - Simple refs
-> - Simple methods
 > - Passing props to child components
 > - Emitting events to parent components
 > - CSS class binding
@@ -54,7 +79,7 @@ _The following projects can be done as soon as you've completed Lesson 2_
 > - Emitting events to parent components
 > - Computed variables
 
-#### Level 2
+#### Level 3
 
 _The following projects can be done as soon as you've completed Lesson 3_
 
@@ -74,7 +99,7 @@ _The following projects can be done as soon as you've completed Lesson 3_
 > - Model binding with `v-model`
 > - Computed variables
 
-#### Level 3
+#### Level 4
 
 _The following projects can be done as soon as you've completed Lesson 4_
 
