@@ -4,7 +4,7 @@
 
 Welcome to the Vue.js workshop! In this course we're going to explore all the building blocks of Vue.js--a progressive front end framework with the ability to scale between a lightweight library and full featured framework depending on your application's needs.
 
-[![Vue Documentary](https://img.youtube.com/vi/OrxmtDw4pVI/0.jpg)](https://www.youtube.com/watch?v=[YOUTUBE_VIDEO_ID_HERE](https://www.youtube.com/watch?v=OrxmtDw4pVI))
+[![Vue Documentary](https://img.youtube.com/vi/OrxmtDw4pVI/0.jpg)](https://www.youtube.com/watch?v=OrxmtDw4pVI)
 
 ## Who is this course for?
 
