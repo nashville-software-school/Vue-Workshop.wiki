@@ -36,17 +36,11 @@ Add the following settings
 "vue.splitEditors.icon": true,
 "[javascript]": {
   "editor.insertSpaces": true,
-  "editor.formatOnSave": true,
-  "editor.codeActionsOnSave": {
-    "source.organizeImports": true
-  }
+  "editor.formatOnSave": true
 },
 "[vue]": {
   "editor.insertSpaces": true,
-  "editor.formatOnSave": true,
-  "editor.codeActionsOnSave": {
-    "source.organizeImports": true
-  }
+  "editor.formatOnSave": true
 },
 ```
 
