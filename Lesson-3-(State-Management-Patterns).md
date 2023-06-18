@@ -95,7 +95,7 @@ import App from './App.vue'
 createApp(App).use(PrimeVue).mount('#app')
 ```
 
-> **NOTE:** PrimeVue has an excellent selection of pre-built themes and swapping them out is incredibly simple. To see the full list available check out their [theming documentation](https://primevue.org/theming/). I've chosen **arya-green** theme for this application, but you're welcome to use any of the others listed. The only thing you'll need to change in your code is that last `import` statement inside `main.js`
+> **NOTE:** PrimeVue has an excellent selection of pre-built themes and swapping them out is incredibly simple. To see the full list available check out their [theming documentation](https://primevue.org/theming/). I've chosen **arya-green** theme for this application, but you're welcome to use any of the others listed. The only thing you'll need to change in your code is the `import` statement inside `main.js`
 
 ### PrimeFlex
 
