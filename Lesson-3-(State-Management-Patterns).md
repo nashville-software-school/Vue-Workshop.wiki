@@ -634,7 +634,6 @@ const saveRecipes = () => {
   localStorage.setItem('recipes', JSON.stringify(favorites.value))
 }
 
-```js
 const saveFavorites = () => {
   localStorage.setItem('recipes', JSON.stringify(favorites.value))
 }
