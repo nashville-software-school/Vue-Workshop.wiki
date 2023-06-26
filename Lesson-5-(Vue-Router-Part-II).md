@@ -63,7 +63,7 @@ If you click the Login button you should get a Google popup asking you to authen
 
 > **NOTE**: Make sure your application is running on `localhost` and not `127.0.0.1` or you will get an error about an unauthorized domain
 
-You'll notice that once you log in, we don't see the Logout button. And if you were to insect `App.vue` in the Vue Devtools you'll see that the `user` object is still `null`. This is because we're never actually ever setting the `user` state to anything. 
+You'll notice that once you log in, we don't see the Logout button. And if you were to inspect `App.vue` in the Vue Devtools you'll see that the `user` object is still `null`. This is because we're never actually ever setting the `user` state to anything. 
 
 The best way to do this in Firebase is to use a function that they provide called `onAuthStateChanged`. This takes a callback function that will fire any time the user logs in or logs out. You could call this from anywhere, but I personally like to set this up inside `main.js` (for reasons we'll get into later). Update `main.js` to include the following imports, and then call the `onAuthStateChanged` function at the bottom.
 
