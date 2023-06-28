@@ -9,7 +9,8 @@ In this lesson we're going to explore how to unit test our Vue components using 
 > Learning Objectives: By the end of this chapter you should know how to
 >
 > - Set up a project to use Vitest
-> - Write, run, and debug unit/integration tests
+> - Create a test plan
+> - Write & run unit/integration tests
 
 ## Setup
 
