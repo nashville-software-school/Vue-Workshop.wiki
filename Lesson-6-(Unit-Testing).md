@@ -10,7 +10,6 @@ In this lesson we're going to explore how to unit test our Vue components using 
 >
 > - Set up a project to use Vitest
 > - Write, run, and debug unit/integration tests
-> - Generate a test coverage report
 
 ## Setup
 
@@ -211,7 +210,7 @@ The app should display how much a team is winning by
 The text displaying the lead should use correct pluralization
 ```
 
-See if you can write these tests yourself, or expand the section below to see the solution. 
+Create a new file in the `__tests__` directory named `GameStatus.spec.js` and see if you can write these tests yourself. If you need help, expand the section below to see the solution. 
 
 <details>
   <summary>Check solution</summary>
@@ -266,3 +265,123 @@ describe('GameStatus', () => {
 
   ```
 </details>
+
+## Integration tests with the ScoreBoard component
+
+For the remaining test cases we're going to do something called integration testing. The difference in the example is slight, but while unit testing focuses on testing just a single component, integration tests will test entire sections of your application using multiple components. 
+
+So for these last tests we're going to mount the ScoreBoard component and we're going to use the `mount` function instead of the `shallowMount` function. This will result in not just the ScoreBoard getting mounted but also its child components, which are MatchupTitle, GameStatus, and ScoreCard
+
+Start by creating the `ScoreBoard.spec.js` file and putting in the initial "sanity check" test
+
+```js
+import { mount } from '@vue/test-utils'
+import { describe, expect, it } from 'vitest'
+import ScoreBoard from '../ScoreBoard.vue'
+
+describe('ScoreBoard', () => {
+  it('renders properly', () => {
+    const wrapper = mount(ScoreBoard)
+    expect(wrapper.exists()).toBe(true)
+  })
+})
+```
+
+Now let's add a test to check if clicking the `+` button is working correctly. The scenario we want to simulate is that if a user clicked one team's `+` button 3 times, the score should be 3. Here's how we can achieve that:
+
+```js
+it('should increase the score when the + button is clicked', async () => {
+  const wrapper = mount(ScoreBoard)
+  const scoreCards = wrapper.findAll('.score-card')
+
+  expect(scoreCards.length).toBe(2) // Sanity check to confirm we've correctly selected the 2 score cards
+
+  const team1ScoreCard = scoreCards[0]
+  const addButton = team1ScoreCard.find('.button-add')
+
+  await addButton.trigger('click')
+  await addButton.trigger('click')
+  await addButton.trigger('click')
+
+  const score = team1ScoreCard.find('.score')
+
+  expect(score.text()).toBe('3')
+})
+```
+
+In this code we're mounting the component and then grabbing the 2 `<div>` elements with the class of "score-card" (FYI these are located in the `ScoreCard.vue` template) using the `findAll` method. Although it's not really necessary, we do a quick sanity check to make sure that we correctly selected the 2 score card elements. We then search for the button element within team 1's score card. To simulate events on an element we can use the `trigger` method. This method is asynchronous so notice that we need to add the `await` keyword in front of it. Finally we select the element with the class of `score` and check its text to confirm that it is 3.
+
+Now see if you can write the 2 last test cases to confirm that the `-` button decreases the score, and that a team's score can't decrease past 0. If you need help you can expand the solution below.
+
+<details>
+  <summary>Check solution</summary>
+  
+
+  ```js
+import { mount } from '@vue/test-utils'
+import { describe, expect, it } from 'vitest'
+import ScoreBoard from '../ScoreBoard.vue'
+
+describe('ScoreBoard', () => {
+  it('renders properly', () => {
+    const wrapper = mount(ScoreBoard)
+    expect(wrapper.exists()).toBe(true)
+  })
+
+  it('increases score when + button is clicked', async () => {
+    const wrapper = mount(ScoreBoard)
+    const scoreCards = wrapper.findAll('.score-card')
+
+    expect(scoreCards.length).toBe(2) // Sanity check to confirm we've correctly selected the 2 score cards
+
+    const team1ScoreCard = scoreCards[0]
+    const addButton = team1ScoreCard.find('.button-add')
+    const score = team1ScoreCard.find('.score')
+
+    await addButton.trigger('click')
+    await addButton.trigger('click')
+    await addButton.trigger('click')
+
+    expect(score.text()).toBe('3')
+  })
+
+  it('decreases score when - button is clicked', async () => {
+    const wrapper = mount(ScoreBoard)
+    const scoreCards = wrapper.findAll('.score-card')
+
+    expect(scoreCards.length).toBe(2) // Confirm we've correctly selected the 2 score cards
+
+    const team1ScoreCard = scoreCards[0]
+    const addButton = team1ScoreCard.find('.button-add')
+    const minusButton = team1ScoreCard.find('.button-minus')
+    const score = team1ScoreCard.find('.score')
+
+    // Add three points then take away 1
+    await addButton.trigger('click')
+    await addButton.trigger('click')
+    await addButton.trigger('click')
+    await minusButton.trigger('click')
+
+    expect(score.text()).toBe('2')
+  })
+
+  it('does not allow score below 0', async () => {
+    const wrapper = mount(ScoreBoard)
+    const scoreCards = wrapper.findAll('.score-card')
+
+    expect(scoreCards.length).toBe(2) // Confirm we've correctly selected the 2 score cards
+
+    const team1ScoreCard = scoreCards[0]
+    const minusButton = team1ScoreCard.find('.button-minus')
+    const score = team1ScoreCard.find('.score')
+
+    await minusButton.trigger('click')
+    await minusButton.trigger('click')
+    await minusButton.trigger('click')
+
+    expect(score.text()).toBe('0')
+  })
+})
+  ```
+</details>
+ 
